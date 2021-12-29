@@ -1,8 +1,4 @@
 [[Strong dependency]]
-1) .NET platform
-2) C# language
-3) NUnit
-4) Console application
 
 [[Useful links]]
 - https://youtu.be/kzT0Cof4GKk

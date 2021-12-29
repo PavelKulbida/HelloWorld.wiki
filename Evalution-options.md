@@ -1,0 +1,4 @@
+- Serilog / NLog / Log4Net
+- async / await
+- application assembly
+- ?

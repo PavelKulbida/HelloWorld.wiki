@@ -1,4 +1,5 @@
 - https://youtu.be/kzT0Cof4GKk
+- https://youtu.be/hY208YyHyOc
 - https://habr.com/ru/post/153225
 - https://www.ozon.ru/product/vnedrenie-zavisimostey-na-platforme-net-2-e-izdanie-228756630
 - https://tyapk.ru/blog/post/the-zen-of-python

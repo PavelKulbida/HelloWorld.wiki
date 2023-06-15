@@ -6,4 +6,5 @@
 - https://refactoring.guru/ru/replace-nested-conditional-with-guard-clauses
 - https://docs.microsoft.com/ru-ru/windows/win32/debug/system-error-codes--0-499-
 - https://pt.slideshare.net/SmartStepGroup/unit-testing-29204419
+- https://hwdtech.ru/
 - https://omsk.hh.ru/employer/3364874
